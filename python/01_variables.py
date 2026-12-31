@@ -1,1 +1,1 @@
-        # 01_variables.py # Variables and types name = "Jessica" age = 31 height_feet = 5.2 is_developer = True print(name, age, height_feet, is_developer) 
+# 01_variables.py # Variables and types name = "Jessica" age = 31 height_feet = 5.2 is_developer = True print(name, age, height_feet, is_developer) 
